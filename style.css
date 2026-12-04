@@ -262,6 +262,112 @@ footer {
 
 .quiz-score .big { font-size: 2.6rem; color: var(--accent); }
 
+/* ---------- Arguments ---------- */
+.arg-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.3rem 1.5rem;
+  margin-bottom: 1.1rem;
+  position: relative;
+}
+
+.arg-card h3 {
+  font-weight: normal;
+  color: var(--accent);
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+  padding-left: 2.2rem;
+}
+
+.arg-num {
+  position: absolute;
+  top: 1.2rem;
+  left: 1.4rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  color: var(--accent-2);
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arg-card p { color: #d5d3cd; margin-bottom: 0.8rem; }
+
+.arg-ref {
+  font-size: 0.9rem;
+  color: var(--accent-2);
+  background: var(--panel-2);
+  border-radius: 6px;
+  padding: 0.6rem 0.9rem;
+}
+
+/* ---------- Penseurs ---------- */
+.author-card.prio { border-color: rgba(212, 162, 74, 0.5); }
+.author-card .oeuvres {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+  font-style: italic;
+}
+
+/* ---------- Vocabulaire ---------- */
+.vocab-search {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.7rem 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.vocab-search:focus { outline: none; border-color: var(--accent); }
+
+.vocab-subtitle {
+  font-weight: normal;
+  color: var(--accent-2);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.vocab-item {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.8rem 1.1rem;
+  margin-bottom: 0.6rem;
+}
+
+.vocab-item strong { color: var(--accent); }
+.vocab-item p { font-size: 0.95rem; color: #d5d3cd; margin-top: 0.25rem; }
+
+/* ---------- Sujets & références (méthode) ---------- */
+.sujets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.sujet-card, .ref-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.9rem 1.1rem;
+}
+
+.sujet-card strong { color: var(--accent); font-weight: normal; display: block; margin-bottom: 0.4rem; }
+.sujet-card p, .ref-card p { font-size: 0.88rem; color: var(--muted); }
+.ref-card { margin-bottom: 0.8rem; }
+.ref-card strong { color: var(--accent-2); font-weight: normal; display: block; margin-bottom: 0.3rem; }
+
 /* ---------- Méthode ---------- */
 .method-intro {
   background: linear-gradient(135deg, var(--panel-2), var(--panel));

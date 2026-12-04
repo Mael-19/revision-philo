@@ -60,6 +60,22 @@ function renderCours() {
   return wrap;
 }
 
+/* ---------------- Arguments ---------------- */
+function renderArguments() {
+  const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:0.5rem">⚖️ Arguments classiques réutilisables</h2><p style="color:var(--muted);margin-bottom:1.4rem">Chaque argument est formulé en quelques phrases pour pouvoir être adapté. Les citations sont des repères : vérifie la traduction.</p></div>');
+  ARGUMENTS.forEach((a, i) => {
+    wrap.appendChild(el(`
+      <div class="arg-card">
+        <div class="arg-num">${i + 1}</div>
+        <h3>${a.titre}</h3>
+        <p>${a.texte}</p>
+        <div class="arg-ref">📌 ${a.ref}</div>
+      </div>
+    `));
+  });
+  return wrap;
+}
+
 /* ---------------- Citations ---------------- */
 function renderCitations() {
   const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:1.4rem">💬 Citations à retenir</h2></div>');
@@ -74,20 +90,62 @@ function renderCitations() {
   return wrap;
 }
 
-/* ---------------- Auteurs ---------------- */
-function renderAuteurs() {
-  const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:1.4rem">👤 Les auteurs et leurs idées</h2></div>');
+/* ---------------- Penseurs ---------------- */
+function renderPenseurs() {
+  const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:0.5rem">👤 Les penseurs</h2><p style="color:var(--muted);margin-bottom:1.4rem">Pour chaque auteur : une thèse, un raisonnement, une œuvre et une limite. ⭐ = à maîtriser en priorité.</p></div>');
   const grid = el('<div class="author-grid"></div>');
-  AUTEURS.forEach((a) => {
+  [...AUTEURS].sort((x, y) => (y.priorite ? 1 : 0) - (x.priorite ? 1 : 0)).forEach((a) => {
     grid.appendChild(el(`
-      <div class="author-card">
-        <h3>${a.nom}</h3>
+      <div class="author-card${a.priorite ? " prio" : ""}">
+        <h3>${a.priorite ? '⭐ ' : ''}${a.nom}</h3>
         <div class="idee">${a.idee}</div>
+        ${a.oeuvres ? `<div class="oeuvres">📚 ${a.oeuvres}</div>` : ""}
         <p>${a.detail}</p>
       </div>
     `));
   });
   wrap.appendChild(grid);
+  return wrap;
+}
+
+/* ---------------- Vocabulaire ---------------- */
+function renderVocabulaire() {
+  const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:1.4rem">🔤 Vocabulaire philosophique</h2></div>');
+  const search = el('<input type="text" id="vocab-search" class="vocab-search" placeholder="Rechercher un terme…">');
+  wrap.appendChild(search);
+  const defs = el('<div class="vocab-list" id="vocab-list"></div>');
+  const defsTitle = el('<h3 class="vocab-subtitle">Définitions</h3>');
+  wrap.appendChild(defsTitle);
+  wrap.appendChild(defs);
+
+  VOCABULAIRE.forEach((v) => {
+    defs.appendChild(el(`
+      <div class="vocab-item" data-term="${v.terme.toLowerCase()}">
+        <strong>${v.terme}</strong>
+        <p>${v.def}</p>
+      </div>
+    `));
+  });
+
+  const distTitle = el('<h3 class="vocab-subtitle" style="margin-top:2rem">Distinctions conceptuelles à maîtriser</h3>');
+  const dists = el('<div class="vocab-list"></div>');
+  DISTINCTIONS.forEach((d) => {
+    dists.appendChild(el(`
+      <div class="vocab-item">
+        <strong>${d.titre}</strong>
+        <p>${d.texte}</p>
+      </div>
+    `));
+  });
+  wrap.appendChild(distTitle);
+  wrap.appendChild(dists);
+
+  search.addEventListener("input", () => {
+    const q = search.value.toLowerCase();
+    defs.querySelectorAll(".vocab-item").forEach((item) => {
+      item.style.display = item.textContent.toLowerCase().includes(q) ? "" : "none";
+    });
+  });
   return wrap;
 }
 
@@ -246,14 +304,38 @@ function renderMethode() {
       </div>
     `));
   });
+
+  wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">📝 20 sujets d\'entraînement</h3>'));
+  const sujetsGrid = el('<div class="sujets-grid"></div>');
+  SUJETS.forEach((s, i) => {
+    sujetsGrid.appendChild(el(`
+      <div class="sujet-card">
+        <strong>${i + 1}. ${s.titre}</strong>
+        <p>${s.enjeux}</p>
+      </div>
+    `));
+  });
+  wrap.appendChild(sujetsGrid);
+
+  wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">🎨 Références littéraires et artistiques</h3>'));
+  REFERENCES.forEach((r) => {
+    wrap.appendChild(el(`
+      <div class="ref-card">
+        <strong>${r.oeuvre}</strong>
+        <p>${r.point}</p>
+      </div>
+    `));
+  });
   return wrap;
 }
 
 /* ---------------- Navigation ---------------- */
 const renderers = {
   cours: renderCours,
+  arguments: renderArguments,
+  penseurs: renderPenseurs,
   citations: renderCitations,
-  auteurs: renderAuteurs,
+  vocabulaire: renderVocabulaire,
   cartes: renderCartes,
   quiz: renderQuiz,
   methode: renderMethode

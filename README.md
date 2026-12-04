@@ -16,11 +16,13 @@ python3 -m http.server 8000
 ## Onglets
 
 - **Cours** : sections dépliables par notion
+- **Arguments** : 20 arguments classiques réutilisables en dissertation (avec références)
+- **Penseurs** : fiche par auteur (thèse, raisonnement, œuvres, limite) — ⭐ = à maîtriser en priorité
 - **Citations** : les citations à retenir
-- **Auteurs** : fiche par auteur (idée + détail)
+- **Vocabulaire** : définitions + distinctions conceptuelles, avec barre de recherche
 - **Flashcards** : révision active (mélange aléatoire, retournement)
 - **Quiz** : QCM avec correction et score
-- **Méthode** : apprendre à disserter (intro, problématique, plan)
+- **Méthode** : apprendre à disserter (intro, problématique, plan), 20 sujets d'entraînement et références littéraires/artistiques
 
 ## Ajouter du contenu plus tard
 
@@ -29,11 +31,19 @@ Tout le contenu est dans **`js/content.js`** :
 | Tableau        | Rôle                                                        |
 | -------------- | ----------------------------------------------------------- |
 | `NOTIONS`      | Cours : titre, intro, `sections`, `cartes` (flashcards), `quiz` |
+| `ARGUMENTS`    | Arguments classiques (titre, texte, ref)                    |
+| `AUTEURS`      | Fiches penseurs (nom, idee, détail, `oeuvres`, `priorite`)  |
 | `CITATIONS`    | Citations (texte, auteur, notion)                           |
-| `AUTEURS`      | Fiches auteurs (nom, idée, détail)                          |
+| `VOCABULAIRE`  | Définitions (terme, def)                                    |
+| `DISTINCTIONS` | Distinctions conceptuelles (titre, texte)                   |
+| `SUJETS`       | 20 sujets de dissertation (titre, enjeux)                   |
+| `REFERENCES`   | Références littéraires et artistiques (oeuvre, point)       |
 | `METHODE`      | Chapitres de méthode (titre, intro, `blocs` avec `points`)  |
 
 Pour ajouter une nouvelle notion, copier la structure d'une entrée existante
 de `NOTIONS` avec un nouvel `id` : les onglets Cours, Flashcards et Quiz la
 prendront automatiquement en compte. Pour un sélecteur multi-notions, ajouter
 des entrées au tableau `NOTIONS` puis adapter `currentNotion` dans `js/app.js`.
+
+Dossier d'origine : fiches de préparation à la dissertation « La religion »
+(20 sujets, arguments, penseurs, vocabulaire, distinctions, références).
