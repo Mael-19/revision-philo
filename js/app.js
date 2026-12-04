@@ -123,7 +123,7 @@ function renderPenseurs() {
         <h3>${a.priorite ? '⭐ ' : ''}${a.nom}</h3>
         <div class="idee">${a.idee}</div>
         ${a.oeuvres ? `<div class="oeuvres">📚 ${a.oeuvres}</div>` : ""}
-        <p>${a.detail}</p>
+        <p>${a.detail.replace(/\n/g, "<br>")}</p>
       </div>
     `));
   });
