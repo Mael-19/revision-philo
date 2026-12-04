@@ -3,6 +3,27 @@
 const app = document.getElementById("app");
 const tabs = document.querySelectorAll("#tabs button");
 let currentNotion = NOTIONS[0].id;
+let currentTab = "cours";
+
+const hasNotion = (x) => !x.notions || x.notions.includes(currentNotion);
+
+function renderNotionSwitch() {
+  const sw = document.getElementById("notion-switch");
+  if (!sw) return;
+  sw.innerHTML = "";
+  NOTIONS.forEach((n) => {
+    const b = document.createElement("button");
+    b.textContent = `${n.emoji} ${n.titre}`;
+    b.classList.toggle("active", n.id === currentNotion);
+    b.addEventListener("click", () => {
+      if (n.id === currentNotion) return;
+      currentNotion = n.id;
+      renderNotionSwitch();
+      switchTab(currentTab);
+    });
+    sw.appendChild(b);
+  });
+}
 
 function getNotion(id) {
   return NOTIONS.find((n) => n.id === id) || NOTIONS[0];
@@ -63,7 +84,7 @@ function renderCours() {
 /* ---------------- Arguments ---------------- */
 function renderArguments() {
   const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:0.5rem">⚖️ Arguments classiques réutilisables</h2><p style="color:var(--muted);margin-bottom:1.4rem">Chaque argument est formulé en quelques phrases pour pouvoir être adapté. Les citations sont des repères : vérifie la traduction.</p></div>');
-  ARGUMENTS.forEach((a, i) => {
+  ARGUMENTS.filter(hasNotion).forEach((a, i) => {
     wrap.appendChild(el(`
       <div class="arg-card">
         <div class="arg-num">${i + 1}</div>
@@ -102,7 +123,7 @@ function renderExemples() {
 /* ---------------- Citations ---------------- */
 function renderCitations() {
   const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:1.4rem">💬 Citations à retenir</h2></div>');
-  CITATIONS.forEach((c) => {
+  CITATIONS.filter(hasNotion).forEach((c) => {
     wrap.appendChild(el(`
       <div class="quote-card">
         <blockquote>« ${c.texte} »</blockquote>
@@ -117,7 +138,7 @@ function renderCitations() {
 function renderPenseurs() {
   const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:0.5rem">👤 Les penseurs</h2><p style="color:var(--muted);margin-bottom:1.4rem">Pour chaque auteur : une thèse, un raisonnement, une œuvre et une limite. ⭐ = à maîtriser en priorité.</p></div>');
   const grid = el('<div class="author-grid"></div>');
-  [...AUTEURS].sort((x, y) => (y.priorite ? 1 : 0) - (x.priorite ? 1 : 0)).forEach((a) => {
+  [...AUTEURS].filter(hasNotion).sort((x, y) => (y.priorite ? 1 : 0) - (x.priorite ? 1 : 0)).forEach((a) => {
     grid.appendChild(el(`
       <div class="author-card${a.priorite ? " prio" : ""}">
         <h3>${a.priorite ? '⭐ ' : ''}${a.nom}</h3>
@@ -132,7 +153,7 @@ function renderPenseurs() {
   wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">📖 Œuvres expliquées — le problème, l\'argument, l\'usage</h3>'));
   let current = null;
   let group = null;
-  OEUVRES.forEach((o) => {
+  OEUVRES.filter(hasNotion).forEach((o) => {
     if (o.philosophe !== current) {
       current = o.philosophe;
       group = el(`<div class="oeuvre-group"><h4 style="color:var(--accent);font-weight:normal;font-size:1.15rem;margin:1.2rem 0 0.7rem">${current}</h4></div>`);
@@ -159,7 +180,7 @@ function renderVocabulaire() {
   wrap.appendChild(defsTitle);
   wrap.appendChild(defs);
 
-  VOCABULAIRE.forEach((v) => {
+  VOCABULAIRE.filter(hasNotion).forEach((v) => {
     defs.appendChild(el(`
       <div class="vocab-item" data-term="${v.terme.toLowerCase()}">
         <strong>${v.terme}</strong>
@@ -170,7 +191,7 @@ function renderVocabulaire() {
 
   const distTitle = el('<h3 class="vocab-subtitle" style="margin-top:2rem">Distinctions conceptuelles à maîtriser</h3>');
   const dists = el('<div class="vocab-list"></div>');
-  DISTINCTIONS.forEach((d) => {
+  DISTINCTIONS.filter(hasNotion).forEach((d) => {
     dists.appendChild(el(`
       <div class="vocab-item">
         <strong>${d.titre}</strong>
@@ -346,9 +367,9 @@ function renderMethode() {
     `));
   });
 
-  wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">📝 20 sujets d\'entraînement</h3>'));
+  wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">📝 Sujets d\'entraînement</h3>'));
   const sujetsGrid = el('<div class="sujets-grid"></div>');
-  SUJETS.forEach((s, i) => {
+  SUJETS.filter(hasNotion).forEach((s, i) => {
     sujetsGrid.appendChild(el(`
       <div class="sujet-card">
         <strong>${i + 1}. ${s.titre}</strong>
@@ -401,10 +422,12 @@ const renderers = {
 };
 
 function switchTab(name) {
+  currentTab = name;
   tabs.forEach((t) => t.classList.toggle("active", t.dataset.tab === name));
   app.innerHTML = "";
   app.appendChild(renderers[name]());
 }
 
 tabs.forEach((t) => t.addEventListener("click", () => switchTab(t.dataset.tab)));
+renderNotionSwitch();
 switchTab("cours");

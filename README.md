@@ -1,7 +1,7 @@
 # Révision Philo — site de révision
 
 Site statique (HTML/CSS/JS, aucune dépendance) pour réviser la philosophie.
-Première notion disponible : **La Religion** + **Méthode de la dissertation**.
+Deux notions disponibles : **La Religion** et **La Nature** (sélecteur en haut de page) + **Méthode de la dissertation et de l'explication de texte**.
 
 ## Lancer le site
 
@@ -46,10 +46,11 @@ Tout le contenu est dans **`js/content.js`** :
 | `BIBLIOGRAPHIE`| Textes prioritaires de révision (chaînes simples)           |
 | `METHODE`      | Chapitres de méthode (titre, intro, `blocs` avec `points`)  |
 
+Les onglets Cours, Flashcards, Quiz, Arguments, Citations, Penseurs, Vocabulaire et Sujets d'entraînement sont filtrés par notion. Par défaut, une entrée sans champ `notions` appartient à La Religion ; pour la rendre visible dans plusieurs notions, ajoutez `notions: ["La Religion", "La Nature"]`. Les onglets Exemples et Méthode restent communs.
+
 Pour ajouter une nouvelle notion, copier la structure d'une entrée existante
-de `NOTIONS` avec un nouvel `id` : les onglets Cours, Flashcards et Quiz la
-prendront automatiquement en compte. Pour un sélecteur multi-notions, ajouter
-des entrées au tableau `NOTIONS` puis adapter `currentNotion` dans `js/app.js`.
+de `NOTIONS` avec un nouvel `id` : le sélecteur du haut de page la proposera
+automatiquement, et les onglets filtrés la prendront en compte.
 
 Dossier d'origine : fiches de préparation à la dissertation « La religion »
 (20 sujets, arguments, penseurs, vocabulaire, distinctions, références).
