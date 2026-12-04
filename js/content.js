@@ -363,6 +363,55 @@ const NOTIONS = [
           "Nature et liberté : être libre, est-ce s'arracher à la nature ? L'homme est-il libre par nature ?",
           "Nature et bonheur / justice / morale : la nature peut-elle être un modèle de justice ? Peut-on parler d'une nature humaine ?"
         ]
+      },
+      {
+        titre: "La nature : un mot aux multiples visages",
+        contenu: [
+          "Terme polysémique : ce qui vit, ce qui est donné au départ (sans intervention de l'homme), ce qui s'oppose à l'artificiel (fabriqué par l'homme), relié au sauvage (silvae), au brut, au sacré, aux ressources, au vierge, au généreux — la « mère nature ».",
+          "« Mère nature » : origine et engendrement, elle veille et nourrit sans intervention de l'homme — Spinoza parle de « nature naturante ».",
+          "« Chassez le naturel, il revient au galop » : ce qui relève de l'inné ne peut être contenu par la culture — l'homme tente de briguer la nature (une mauvaise nature ?).",
+          "« La nature fait bien les choses » : ordre naturel et finalité chez Aristote, comme si la nature était intelligente.",
+          "« C'est dans sa nature » : ce qui ne se modifie pas, l'essence même d'un être.",
+          "Idée de cosmos : une totalité ordonnée."
+        ]
+      },
+      {
+        titre: "Prométhée et Épiméthée : la fragilité de l'homme",
+        contenu: [
+          "Dans le mythe (Protagoras), Épiméthée distribue toutes les qualités aux animaux et oublie l'homme : la nature ne lui a rien donné.",
+          "Prométhée vole le feu (et la technique) pour compenser : l'homme est un être fragile qui dépend de l'éducation et de l'artifice.",
+          "Chez Léonard de Vinci, la nature sert de modèle : les machines volantes s'inspirent des chauves-souris. L'outil et la technique sont des ruses de la raison.",
+          "Ne pas confondre autarcie et solitude : l'homme est le plus dépendant des animaux."
+        ]
+      },
+      {
+        titre: "Exister par nature ou par l'art",
+        contenu: [
+          "Exister par nature : sans intervention de l'homme, produit par la puissance d'engendrement de la nature — spontanéité, mouvement, vivant.",
+          "Exister par l'art : auxiliaire, artefact, mouvement mécanique — la montre, l'horloge, les automates.",
+          "La médecine est auxiliaire de la nature : elle aide au fonctionnement normal — sauf dans le transhumanisme, où l'on cherche à dépasser la nature.",
+          "Pour Descartes, le mouvement est le même dans la nature et dans la machine."
+        ]
+      },
+      {
+        titre: "Savoir, instinct, pulsion : l'homme entre nature et liberté",
+        contenu: [
+          "Le savoir est différent de l'instinct, qui lui-même est différent de la pulsion : tendance interne qui exige une réponse immédiate.",
+          "Kant passe par l'éducation — le soin, la discipline, l'instruction — sous forme de loi morale pour atteindre l'autonomie : être capable d'obéir à la loi qui est en nous contre la loi naturelle.",
+          "Bataille (1957) : humaniser, c'est une double négation de la nature — hors de nous par le travail, en nous en arrêtant notre « animalité » par l'éducation.",
+          "L'homme se distingue par la perfectibilité et le désir d'améliorer la vie, qui se manifeste sous la forme de désirs et de pulsions : la loi a pour fonction de réguler le pulsionnel.",
+          "Les comportements qui nous semblent naturels sont souvent des conventions, donc de la culture (l'amour, par exemple).",
+          "Exemple : se nourrir est vital mais aussi culturel — on peut se forcer à ne pas manger ou céder à la gourmandise : la liberté est autre chose que la nature."
+        ]
+      },
+      {
+        titre: "Domination ou devoirs envers la nature",
+        contenu: [
+          "Les penseurs modernes de l'État refusent la loi du plus fort, qui est celle de la nature : l'État et le droit ne se fondent pas sur la naturalité.",
+          "Dérive : le darwinisme social, qui prétend que les sociétés évoluent avec des rapports de domination naturels et des classes sociales légitimes.",
+          "Descartes : « Désormais, nous sommes devenus comme maîtres et possesseurs de la nature » ; Heidegger voit dans la modernité le moment où l'homme s'apprête à s'emparer intégralement de la domination de la terre.",
+          "La science cherche à soumettre la nature en agissant sur elle — mais l'homme a peut-être des devoirs envers la nature : une éthique."
+        ]
       }
     ],
     cartes: [
@@ -386,6 +435,9 @@ const NOTIONS = [
       { q: "Pourquoi la nature ne peut-elle pas fonder le droit ni l'action morale ?", r: "Parce que ce serait légitimer le droit par la force (critique de la loi du plus fort). Si la nature n'est pas une norme, l'homme doit fonder l'action sur des valeurs : tout l'effort moral (Kant) consiste à se donner d'autres principes que ses impulsions et ses inclinations." },
       { q: "Que montre l'exemple du langage sur le rapport nature/culture ?", r: "Le langage articulé est en partie naturel (base génétique et physiologique), mais la langue est une réalité culturelle : convention de signes instituée par une communauté, objet d'apprentissage et de transmission. L'homme est un être de nature ET de culture." },
       { q: "Qu'est-ce que la bionique, et quel problème pose-t-elle ?", r: "Un champ de recherche et d'ingénierie qui transpose dans l'électronique des dispositifs imités du monde vivant. Elle brouille l'opposition naturel/artificiel : les machines s'inspirent du naturel, et le vivant peut être pensé comme une machine." },
+      { q: "Quelle est la double négation de la nature selon Bataille ?", r: "Humaniser = nier la nature deux fois : hors de nous par le travail, et en nous en arrêtant notre « animalité » par l'éducation (L'Érotisme, 1957)." },
+      { q: "Quelle est la différence entre instinct et pulsion ?", r: "L'instinct : comportements non réfléchis, infaillibles, qui assurent la conservation de l'espèce entière sans hésitation. La pulsion : tendance interne qui exige une réponse immédiate." },
+      { q: "Qu'illustre le mythe de Prométhée et Épiméthée ?", r: "La nature n'a rien donné à l'homme (Épiméthée l'oublie) : Prométhée lui vole le feu et la technique — l'homme est fragile et dépend de l'éducation et de l'artifice." }
     ],
     quiz: [
       { q: "Chez Aristote, ce qui existe par nature se caractérise par :", choix: ["L'absence de tout mouvement", "Un principe interne de mouvement et de repos", "Le fait d'être fabriqué par l'homme", "Sa perfection"], rep: 1 },
@@ -404,6 +456,9 @@ const NOTIONS = [
       { q: "« La science a opéré un désenchantement du monde » est de :", choix: ["Descartes", "Max Weber", "Bacon", "Aristote"], rep: 1 },
       { q: "Pourquoi la nature ne peut-elle pas fonder le droit ?", choix: ["Parce qu'elle est muette", "Parce que ce serait légitimer le droit par la force (loi du plus fort)", "Parce que le droit est d'origine divine", "Parce que la nature est injuste"], rep: 1 },
       { q: "Selon Merleau-Ponty, chez l'homme :", choix: ["La culture remplace la nature", "Tout est fabriqué et tout est naturel", "Rien n'est naturel", "Seul l'instinct compte"], rep: 1 },
+      { q: "« Désormais, nous sommes devenus comme maîtres et possesseurs de la nature » — qui ?", choix: ["Bacon", "Descartes", "Kant", "Heidegger"], rep: 1 },
+      { q: "« L'intelligence de l'homme a été celle de l'homo faber avant d'être celle du sapiens » — qui ?", choix: ["Bergson", "Rousseau", "Marx", "Aristote"], rep: 0 },
+      { q: "Pour Kant, l'autonomie morale consiste à :", choix: ["Suivre la loi naturelle", "Obéir à la loi qui est en nous contre la loi naturelle", "S'affranchir de toute loi", "Imiter la nature"], rep: 1 },
     ]
   }
 ];
@@ -437,7 +492,7 @@ const CITATIONS = [
   { texte: "L'homme est l'animal qui n'accepte pas simplement le donné naturel, qui le nie.", auteur: "Bataille", notion: "La Nature", notions: ["La Nature"] },
   { texte: "Tous les corps, le firmament, les étoiles, la Terre et ses royaumes, ne valent pas le moindre des esprits, car il connaît tout cela, et les corps, rien.", auteur: "Pascal", notion: "La Nature", notions: ["La Nature"] },
   { texte: "Les hommes se croient libres parce qu'ils sont ignorants des causes qui les poussent à agir.", auteur: "Spinoza", notion: "La Nature", notions: ["La Nature"] },
-  { texte: "Tout est naturel et fabriqué en l'homme.", auteur: "Merleau-Ponty", notion: "La Nature", notions: ["La Nature"] },
+  { texte: "Tout est fabriqué et tout est naturel chez l'homme.", auteur: "Merleau-Ponty", notion: "La Nature", notions: ["La Nature"] },
   { texte: "La nature [donne la vie] tout autant au virus du sida qu'au bébé phoque, à la peste et au choléra comme à la forêt et au ruisseau.", auteur: "Luc Ferry", notion: "La Nature", notions: ["La Nature"] },
   { texte: "Contrairement à ce qu'on croit volontiers, l'Homme a depuis longtemps cessé d'évoluer.", auteur: "Jean Rostand", notion: "La Nature", notions: ["La Nature"] },
   { texte: "L'art, c'est tout ce que l'homme ajoute à la nature.", auteur: "Bacon", notion: "La Nature", notions: ["La Nature"] },
@@ -451,6 +506,10 @@ const CITATIONS = [
   { texte: "La religion est une conscience du monde à l'envers.", auteur: "Marx", notion: "La Religion", notions: ["La Religion"] },
   { texte: "Le secret de leur force est la force de ces désirs.", auteur: "Freud", notion: "La Religion", notions: ["La Religion"] },
   { texte: "Le savoir est en effet d'une matière plus dure que la foi, si bien que, s'ils s'entrechoquent, c'est la foi qui se brise.", auteur: "Schopenhauer", notion: "La Religion", notions: ["La Religion"] },
+  { texte: "L'intelligence de l'homme a été celle de l'homo faber avant d'être celle du sapiens, c'est-à-dire la capacité à créer des outils et des outils à créer des outils.", auteur: "Bergson", notion: "La Nature", notions: ["La Nature"] },
+  { texte: "Ce que nous ne sommes pas, et ce que nous n'avons pas, tels sont les objets du désir et de l'amour.", auteur: "Platon", notion: "La Nature", notions: ["La Nature"] },
+  { texte: "Désormais, nous sommes devenus comme maîtres et possesseurs de la nature.", auteur: "Descartes", notion: "La Nature", notions: ["La Nature"] },
+  { texte: "La modernité est le moment où l'homme s'apprête à s'emparer intégralement de la domination de la terre.", auteur: "Heidegger", notion: "La Nature", notions: ["La Nature"] },
 ];
 
 const AUTEURS = [
@@ -483,6 +542,7 @@ const AUTEURS = [
   { nom: "Georges Bataille", notions: ["La Nature"], idee: "L'homme est l'animal qui nie le donné naturel", oeuvres: "L'Érotisme (1957)", detail: "L'homme n'accepte pas simplement le donné naturel : il le nie. Il change le monde extérieur naturel, en tire des outils et des objets fabriqués qui composent un monde nouveau, le monde humain. Il se nie lui-même : il refuse à la satisfaction de ses besoins animaux le cours libre auquel l'animal n'apporterait pas de réserve. Cette négation définit la condition humaine comme rupture avec la nature — source à la fois de la culture et de l'angoisse." },
   { nom: "Merleau-Ponty", notions: ["La Nature"], idee: "Nature et culture indissociables", priorite: true, oeuvres: "Phénoménologie de la perception (1945)", detail: "« Tout est naturel et fabriqué en l'homme. » La culture ne se greffe pas sur une couche préalable de pure nature qui attendrait d'être modifiée : l'homme est d'emblée naturel et culturel. Il est le seul être vivant capable de détourner une conduite purement biologique (à laquelle il ne peut échapper) en une conduite symbolique : se nourrir, besoin biologique, est toujours un acte hautement culturel." },
   { nom: "Jean Rostand", notions: ["La Nature"], idee: "Le facteur biologique au départ du « miracle humain »", oeuvres: "Peut-on modifier l'homme ? (1950)", detail: "Contrairement à ce qu'on croit volontiers, l'Homme a depuis longtemps cessé d'évoluer : du point de vue morphologique et physiologique, l'homme du XXe siècle ne diffère pas essentiellement de l'homme des cavernes. Un homme de ces âges lointains pourrait aussi bien qu'un autre raisonner sur l'existentialisme ou expliquer Picasso. L'importance considérable du facteur social dans l'évolution humaine ne doit pas faire oublier que c'est le facteur biologique qui joue le rôle décisif au départ de l'aventure." },
+  { nom: "Heidegger", notions: ["La Nature"], idee: "La technique comme mode de domination de la terre", oeuvres: "La question de la technique (1953)", detail: "La modernité est le moment où « l'homme s'apprête à s'emparer intégralement de la domination de la terre ». La technique n'est pas un simple outil : elle dévoile la nature comme un stock de ressources à exploiter. Question ouverte : une autre relation à la nature est-elle possible ? Auteur difficile et controversé — à mobiliser avec prudence." },
 ];
 
 const METHODE = {
@@ -760,13 +820,13 @@ const VOCABULAIRE = [
   { terme: "Transcendance", def: "Caractère de ce qui dépasse le monde ou l'ordre de l'expérience ; dans les théologies classiques, Dieu est transcendant au monde." },
   { terme: "Totémisme", def: "Système rituel et symbolique organisant des relations entre un groupe et un emblème ou être non humain ; étudié notamment par Durkheim." },
 
-  { terme: "Nature", notions: ["La Nature"], def: "Chez Aristote, ce qui a en soi-même un principe de mouvement et de repos ; au sens large, le donné qui existe sans intervention de l'homme (milieu naturel) et le donné biologique de l'homme (nature humaine)." },
+  { terme: "Nature", notions: ["La Nature"], def: "Chez Aristote, ce qui a en soi-même un principe de mouvement et de repos ; au sens large, le donné qui existe sans intervention de l'homme (milieu naturel) et le donné biologique de l'homme (nature humaine). Du latin nascere/natus (naître) : même racine qu'inné — l'apparition, la naissance, ce qui est donné au départ, le milieu, l'essence." },
   { terme: "Culture", notions: ["La Nature"], def: "Ce que l'homme ajoute au donné naturel par son activité : techniques, savoirs, mœurs, institutions, œuvres. S'oppose à la nature sans pouvoir s'en détacher." },
   { terme: "Anti-nature", notions: ["La Nature"], def: "Ce qui s'oppose, nie ou rejette le donné naturel. Définir l'homme comme un être d'anti-nature suppose que devenir homme exige un processus de négation de la nature." },
   { terme: "Homo faber", notions: ["La Nature"], def: "L'homme comme fabricant d'outils : celui qui transforme la matière par la technique pour survivre et s'affranchir du milieu naturel (mythe de Prométhée, Protagoras)." },
   { terme: "Perfectibilité", notions: ["La Nature"], def: "Chez Rousseau, capacité propre à l'homme de se transformer lui-même — une faculté qui le distingue de l'animal, sans valeur morale garantie." },
   { terme: "Dénaturation", notions: ["La Nature"], def: "Action de modifier ou de perdre la nature d'une chose. Attention : pour Merleau-Ponty, l'homme n'est pas « dénaturé » — il est d'emblée naturel et culturel." },
-  { terme: "Instinct", notions: ["La Nature"], def: "Programme comportemental inné et spontané propre à l'animal. L'homme, certes ancré dans la nature, peut détourner ses conduites biologiques en conduites symboliques." },
+  { terme: "Instinct", notions: ["La Nature"], def: "Ensemble des comportements non réfléchis et infaillibles qui permettent la conservation d'une espèce entière, sans hésitation. L'homme, certes ancré dans la nature, peut détourner ses conduites biologiques en conduites symboliques." },
   { terme: "Technique", notions: ["La Nature"], def: "Ensemble de procédés et d'outils par lesquels l'homme transforme la nature. Auxiliaire de survie (Prométhée), elle pose aussi la question des limites de la maîtrise." },
   { terme: "Phusis", notions: ["La Nature"], def: "Mot grec désignant la nature (de phuomai : faire pousser, croître, naître), par opposition à l'objet fabriqué et au monde de la techné." },
   { terme: "Techné", notions: ["La Nature"], def: "En grec, toute production humaine : travail, art, techniques. Dans le monde grec, c'est à la techné — non à la culture — que s'oppose la nature." },
@@ -776,6 +836,10 @@ const VOCABULAIRE = [
   { terme: "Ethos", def: "Caractère prescriptif et normatif de la religion : elle prescrit des manières de vivre, des valeurs et des règles d'action." },
   { terme: "Fait social", def: "Chez Durkheim, manières d'agir, de penser et de sentir extérieures à l'individu et qui s'imposent à lui (coercition invisible) ; la religion est un fait social." },
   { terme: "Ouvrier", def: "Du latin opera (l'œuvre) : celui qui œuvre. Pour Marx, le capitalisme abaisse l'œuvre de l'ouvrier — travail aliéné, travailleur paralysé dans son aliénation." },
+  { terme: "Essence", notions: ["La Nature"], def: "Ce qui fait qu'une chose est ce qu'elle est, ce qui la rend connaissable. Dire « c'est dans sa nature » renvoie à une essence tenue pour non modifiable." },
+  { terme: "Artefact", notions: ["La Nature"], def: "Du latin arte : produit par l'art, objet fabriqué par l'homme — par opposition à l'être naturel." },
+  { terme: "Pulsion", notions: ["La Nature"], def: "Tendance interne qui exige une réponse immédiate. À distinguer de l'instinct, comportement non réfléchi et infaillible propre à l'espèce." },
+  { terme: "Liberté", notions: ["La Nature"], def: "Capacité d'être la cause de notre action. Elle se distingue de la nature : on peut se forcer à ne pas manger ou céder à la gourmandise." },
 ];
 
 const DISTINCTIONS = [
@@ -848,6 +912,10 @@ const SUJETS = [
   { titre: "Peut-on se donner comme règle morale de suivre la nature ?", notions: ["La Nature"], enjeux: "Naturalisme moral ; effort moral kantien contre les inclinations ; nature comme mesure (Épicure) ou comme carcan." },
   { titre: "Est-il légitime d'opposer en l'homme la nature et la culture ?", notions: ["La Nature"], enjeux: "Superposition de deux couches ou indissociabilité (Merleau-Ponty) ; langage et langue ; inné/acquis." },
   { titre: "La nature a-t-elle des droits ?", notions: ["La Nature"], enjeux: "Écologie et éthique environnementale ; sujet de droit ; valeur intrinsèque de la nature contre sa réduction à une ressource." },
+  { titre: "Tout ce qui est techniquement possible est-il souhaitable ?", notions: ["La Nature"], enjeux: "Transhumanisme, limite entre auxiliaire et dépassement de la nature, responsabilité, éthique de la technique." },
+  { titre: "Faut-il rivaliser avec la nature ? S'en inspirer ?", notions: ["La Nature"], enjeux: "Biomimétisme (Vinci, bionique), concurrence ou imitation, maîtrise et humilité." },
+  { titre: "Éduquer l'homme, est-ce le dénaturer ?", notions: ["La Nature"], enjeux: "Kant (soin, discipline, instruction), Bataille (arrêt de l'animalité), conventions et culture, perfectibilité." },
+  { titre: "Peut-on distinguer naturel et culturel chez l'homme ? Sommes-nous des êtres dénaturés ?", notions: ["La Nature"], enjeux: "Inné/acquis, conventions, Merleau-Ponty (tout est fabriqué et tout est naturel), artifice de l'humanité." },
 ];
 
 const REFERENCES = [
