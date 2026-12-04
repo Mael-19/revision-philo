@@ -322,6 +322,38 @@ const METHODE = {
       ]
     },
     {
+      titre: "Explication de texte : ce qu'on attend de vous et la démarche de lecture",
+      points: [
+        "Le texte proposé est l'extrait d'une œuvre d'un philosophe, dont idéalement vous connaissez le nom et l'époque. Si ce n'est pas le cas, la « sobriété » est de mise : ne pas inventer de date, ne pas ajouter « grand philosophe », surtout si vous ne le connaissez pas.",
+        "On n'attend pas de vous que vous connaissiez la doctrine de l'auteur : il s'agit de tester vos aptitudes à entrer dans la pensée d'un auteur, à « discuter » avec lui, dans le cadre d'un extrait d'une vingtaine de lignes.",
+        "Le texte constitue une unité cohérente, il a une valeur en lui-même (et non pas d'abord par rapport à l'ensemble de l'œuvre) : si certains aspects de la pensée de l'auteur peuvent vous aider à comprendre l'extrait, ce sera à votre avantage.",
+        "Première exigence : la problématisation. Tout texte de philosophie est sous-tendu, plus ou moins explicitement, par un problème : tout texte doit être vu comme une réponse argumentée à un problème philosophique. Votre premier souci sera d'identifier la problématique à l'œuvre dans le texte et son caractère paradoxal — démarche commune avec la dissertation.",
+        "Premier travail de lecture (à répéter) : chercher le sens global, cibler le cadre de la réflexion (grands thèmes, repérage de la thèse si elle est explicite, identification des grandes parties).",
+        "Vient ensuite la lecture active, analytique et détaillée (à répéter aussi) : retrouver le caractère paradoxal du texte. Tout texte contient en général une position particulière (la thèse de l'auteur) écrite contre un préjugé, une conception commune, ou une thèse philosophique réfutée par l'auteur : cette thèse implicite contre laquelle le texte est écrit doit être retrouvée, ce qui implique d'identifier la thèse précise de l'auteur (elle-même pas toujours explicite : à vous de la retrouver et de la reformuler).",
+        "Lire, c'est comprendre : se replacer dans l'intention démonstrative de l'auteur. Que veut-il nous dire ? Quelle est l'originalité de sa position ? Contre quelle conception développe-t-il sa démonstration ? Comment le fait-il ?",
+        "Sans ce caractère problématique, vous risquez le simple résumé, la paraphrase (répéter ce que dit l'auteur), ou le hors-sujet (parler au sujet du texte, développer des connaissances autour du thème sans expliquer le texte lui-même).",
+        "Expliquer, c'est rendre explicite : adoptez une attitude « pédagogique ». Imaginez que ce texte n'a jamais été lu ni compris par celui qui lira votre copie : rendre compte pas à pas, de façon ordonnée et linéaire, de votre compréhension, dans sa dimension logique (cohérence démonstrative : pourquoi commence-t-il par là, pourquoi cet argument, cet exemple ?) et dans son contenu (analyse, définition des notions centrales, valeur et portée des arguments, sous-entendus, ce qui n'est pas dit mais doit être explicité).",
+        "Tout le texte, rien que le texte : le texte ne doit jamais servir de prétexte à réciter votre cours ; ce sont vos connaissances qui doivent être mises au service de la compréhension du texte.",
+        "Enfin, toute explication comporte une dimension critique qui ne doit pas être faite à la fin, dans une dernière partie qui se surajouterait de façon superficielle, mais en même temps que votre explication. Critiquer, en philosophie, c'est examiner la valeur et la portée d'une thèse, d'un argument."
+      ]
+    },
+    {
+      titre: "Explication de texte : la critique et la rédaction finale",
+      points: [
+        "La critique est la discussion que vous menez avec l'auteur, en même temps que vous cherchez à comprendre ce qu'il dit. Elle montre que vous avez bien compris la thèse, sa valeur, sa portée, et que vous avez identifié les enjeux du texte.",
+        "Une telle discussion peut être une confirmation de ce que dit l'auteur (en s'appuyant sur d'autres arguments, ou sur des références philosophiques qui se rapprochent de sa thèse) ; à l'inverse, vous pouvez le réfuter ou le dépasser sur la totalité de sa thèse (exercice difficile) ou sur certains de ses arguments, en vous appuyant sur vos contre-arguments ou sur des points de vue philosophiques contradictoires.",
+        "L'intérêt de la critique est de mettre en relief votre capacité non seulement à comprendre une thèse, mais à en saisir l'intérêt, la valeur et les enjeux. La référence à d'autres auteurs est attendue et devient pertinente lorsqu'elle donne au texte un éclairage supplémentaire, mais ne l'est pas au titre d'une récitation de cours.",
+        "La rédaction finale ressemble dans sa mise en forme à une dissertation : introduction, développement en plusieurs parties, transitions, conclusion.",
+        "L'introduction a pour objectif de problématiser. Quatre moments idéalement : une approche globale du texte, une mise en problématique, une identification (pas trop développée) de la position de l'auteur, et l'annonce du plan (découpage précis du texte).",
+        "Votre plan est celui du texte : une étude de texte est nécessairement linéaire et jamais thématique, puisqu'il s'agit de retrouver une démonstration qui obéit à son ordre propre. Si le repérage des connecteurs logiques et le sens global vous ont permis de distinguer deux ou trois parties (rarement quatre), votre rédaction distinguera deux ou trois parties, appuyées sur les étapes de l'argumentation de l'auteur.",
+        "Attention : un paragraphe n'est pas toujours équivalent à une partie, et souvent l'extrait proposé n'est pas découpé en paragraphes. Vos parties peuvent être divisées en sous-parties, chacune pouvant correspondre à un argument développé par l'auteur.",
+        "Comme dans une dissertation, vos parties doivent être liées par des transitions qui mettent en relief la structure logique de la démonstration de l'auteur, et éventuellement une question ou une objection que l'on peut formuler puis résoudre ensuite, en s'appuyant sur le texte.",
+        "N'hésitez pas à citer le texte (pas dans son intégralité, mais presque...) : passages fondamentaux, concepts centraux.",
+        "Si certains passages vous semblent difficiles à comprendre ou à expliquer, ne donnez surtout pas l'impression de ne pas les avoir vus : il vaut mieux se confronter à une difficulté, la reconnaître ou la souligner, même au risque d'un contresens d'interprétation, plutôt que de l'esquiver.",
+        "Ne versez pas dans le commentaire littéraire : la forme et les procédés littéraires du texte peuvent affiner votre compréhension, mais le travail d'explication porte sur des idées, des arguments, des concepts — en bref, sur un contenu de nature philosophique, sur une pensée."
+      ]
+    },
+    {
       titre: "Exemple concret : la correction « foi et savoir » (Schopenhauer, Sur la religion, §175)",
       points: [
         "Introduction en pratique : partir d'une distinction commune — « nous confondons souvent ce que nous savons avec ce que nous croyons savoir » — puis dégager la thèse de l'auteur (foi et savoir doivent être séparés) et la transformer en problème : cette position est-elle légitime, doit-elle être partagée ? Annonce du plan d'analyse : « nous analyserons d'abord le texte, puis nous en discuterons la pertinence ».",
