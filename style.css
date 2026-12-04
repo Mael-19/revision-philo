@@ -1,0 +1,298 @@
+:root {
+  --bg: #0f1117;
+  --panel: #181b24;
+  --panel-2: #1f2330;
+  --border: #2b3040;
+  --text: #e8e6e1;
+  --muted: #9aa0ae;
+  --accent: #d4a24a;
+  --accent-2: #8ea7c8;
+  --good: #6fbf8b;
+  --bad: #d97a7a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(15, 17, 23, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 1.5rem 0;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  font-weight: normal;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.8rem;
+}
+
+nav { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+
+nav button {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+nav button:hover { color: var(--text); }
+nav button.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+main { max-width: 880px; margin: 0 auto; padding: 2rem 1.2rem 4rem; }
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 1.5rem;
+  border-top: 1px solid var(--border);
+  font-style: italic;
+}
+
+/* ---------- Cours ---------- */
+.notion-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.notion-header h2 { font-size: 2rem; font-weight: normal; }
+.notion-emoji { font-size: 2rem; }
+
+.intro-box {
+  background: linear-gradient(135deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  padding: 1.2rem 1.4rem;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+  font-style: italic;
+  color: var(--text);
+}
+
+.section {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 1.4rem;
+  overflow: hidden;
+}
+
+.section-title {
+  width: 100%;
+  text-align: left;
+  background: var(--panel-2);
+  border: none;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 1.15rem;
+  padding: 1rem 1.4rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-title .chev { transition: transform 0.2s; color: var(--muted); }
+.section.open .section-title .chev { transform: rotate(180deg); }
+
+.section-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.section.open .section-body { max-height: 3000px; }
+
+.section-body-inner { padding: 1.1rem 1.4rem 1.3rem; }
+.section-body p { margin-bottom: 0.8rem; color: #d5d3cd; }
+.section-body p:last-child { margin-bottom: 0; }
+
+/* ---------- Citations ---------- */
+.quote-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent-2);
+  border-radius: 6px;
+  padding: 1.1rem 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.quote-card blockquote { font-size: 1.12rem; font-style: italic; }
+.quote-card .author { margin-top: 0.5rem; color: var(--accent); font-size: 0.95rem; }
+.quote-card .notion-tag { color: var(--muted); font-size: 0.85rem; margin-left: 0.5rem; }
+
+/* ---------- Auteurs ---------- */
+.author-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.author-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.1rem 1.2rem;
+}
+
+.author-card h3 { font-weight: normal; color: var(--accent); font-size: 1.2rem; }
+.author-card .idee { color: var(--accent-2); font-size: 0.95rem; margin-bottom: 0.5rem; }
+.author-card p { font-size: 0.95rem; color: #d5d3cd; }
+
+/* ---------- Flashcards ---------- */
+.flash-scene { perspective: 1200px; max-width: 620px; margin: 0 auto; }
+
+.flash-card {
+  position: relative;
+  width: 100%;
+  min-height: 260px;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.5s;
+}
+
+.flash-card.flipped { transform: rotateY(180deg); }
+
+.flash-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.flash-face.back {
+  transform: rotateY(180deg);
+  background: var(--panel);
+  border-color: var(--accent);
+  font-size: 1.05rem;
+}
+
+.flash-label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1rem; }
+.flash-q { font-size: 1.25rem; }
+
+.flash-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.6rem;
+  flex-wrap: wrap;
+}
+
+.flash-progress { text-align: center; color: var(--muted); margin-top: 1rem; font-size: 0.9rem; }
+
+.btn {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+
+.hint { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 1rem; font-style: italic; }
+
+/* ---------- Quiz ---------- */
+.quiz-viewport { max-width: 640px; margin: 0 auto; }
+
+.quiz-q { font-size: 1.3rem; margin-bottom: 1.4rem; text-align: center; }
+
+.quiz-choices { display: flex; flex-direction: column; gap: 0.7rem; }
+
+.choice {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1.05rem;
+  text-align: left;
+  padding: 0.9rem 1.2rem;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.choice:hover:not(:disabled) { border-color: var(--accent); }
+.choice.correct { border-color: var(--good); color: var(--good); }
+.choice.wrong { border-color: var(--bad); color: var(--bad); }
+.choice:disabled { cursor: default; }
+
+.quiz-feedback { text-align: center; margin-top: 1.2rem; min-height: 1.8rem; font-size: 1.05rem; }
+.quiz-feedback.ok { color: var(--good); }
+.quiz-feedback.ko { color: var(--bad); }
+
+.quiz-score {
+  text-align: center;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 2.5rem 1.5rem;
+}
+
+.quiz-score .big { font-size: 2.6rem; color: var(--accent); }
+
+/* ---------- Méthode ---------- */
+.method-intro {
+  background: linear-gradient(135deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent-2);
+  padding: 1.2rem 1.4rem;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+}
+
+.method-block {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 1.4rem;
+  padding: 1.3rem 1.5rem;
+}
+
+.method-block h3 { font-weight: normal; color: var(--accent); margin-bottom: 0.9rem; font-size: 1.25rem; }
+
+.method-block ul { list-style: none; }
+.method-block li {
+  padding-left: 1.4rem;
+  position: relative;
+  margin-bottom: 0.7rem;
+  color: #d5d3cd;
+}
+.method-block li::before { content: "—"; position: absolute; left: 0; color: var(--accent-2); }
+
+@media (max-width: 560px) {
+  header h1 { font-size: 1.15rem; }
+  main { padding: 1.4rem 0.9rem 3rem; }
+  .notion-header h2 { font-size: 1.6rem; }
+}
