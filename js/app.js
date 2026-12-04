@@ -76,6 +76,29 @@ function renderArguments() {
   return wrap;
 }
 
+/* ---------------- Exemples ---------------- */
+function renderExemples() {
+  const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:0.5rem">🎭 Banque d\'exemples</h2><p style="color:var(--muted);margin-bottom:1.4rem">Des images pour faire travailler les arguments. En dissertation : formule l\'idée générale, raconte brièvement la scène, explique ce qu\'elle prouve — ou ce qu\'elle ne prouve pas.</p></div>');
+
+  wrap.appendChild(el('<h3 class="vocab-subtitle">Comment intégrer ces exemples</h3>'));
+  const regles = el('<div class="method-block" style="margin-bottom:2rem"><ul></ul></div>');
+  const ul = regles.querySelector("ul");
+  REGLES_EXEMPLES.forEach((r) => ul.appendChild(el(`<li>${r}</li>`)));
+  wrap.appendChild(regles);
+
+  EXEMPLES.forEach((x) => {
+    wrap.appendChild(el(`
+      <div class="arg-card">
+        <h3 style="padding-left:0">${x.titre}</h3>
+        <div class="idee" style="color:var(--accent-2);font-size:0.9rem;margin-bottom:0.6rem">${x.source}</div>
+        <p>${x.texte}</p>
+        <div class="arg-ref">⚖️ Ce que l\'exemple prouve — et ses limites : ${x.limite}</div>
+      </div>
+    `));
+  });
+  return wrap;
+}
+
 /* ---------------- Citations ---------------- */
 function renderCitations() {
   const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:1.4rem">💬 Citations à retenir</h2></div>');
@@ -105,6 +128,24 @@ function renderPenseurs() {
     `));
   });
   wrap.appendChild(grid);
+
+  wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">📖 Œuvres expliquées — le problème, l\'argument, l\'usage</h3>'));
+  let current = null;
+  let group = null;
+  OEUVRES.forEach((o) => {
+    if (o.philosophe !== current) {
+      current = o.philosophe;
+      group = el(`<div class="oeuvre-group"><h4 style="color:var(--accent);font-weight:normal;font-size:1.15rem;margin:1.2rem 0 0.7rem">${current}</h4></div>`);
+      wrap.appendChild(group);
+    }
+    group.appendChild(el(`
+      <div class="oeuvre-card">
+        <strong>${o.titre}</strong>
+        <p>${o.texte}</p>
+        <div class="oeuvre-use">🎯 ${o.utiliser}</div>
+      </div>
+    `));
+  });
   return wrap;
 }
 
@@ -317,6 +358,23 @@ function renderMethode() {
   });
   wrap.appendChild(sujetsGrid);
 
+  wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">⚠️ Pièges fréquents et comment les éviter</h3>'));
+  PIEGES.forEach((p) => {
+    wrap.appendChild(el(`
+      <div class="piege-card">
+        <strong>${p.piege}</strong>
+        <p>→ ${p.reponse}</p>
+      </div>
+    `));
+  });
+
+  wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">📚 Mini-bibliographie de révision</h3>'));
+  const biblio = el('<div class="method-block"><ul></ul></div>');
+  const biblioUl = biblio.querySelector("ul");
+  BIBLIOGRAPHIE.forEach((b) => biblioUl.appendChild(el(`<li>${b}</li>`)));
+  wrap.appendChild(biblio);
+  wrap.appendChild(el('<p style="color:var(--muted);font-style:italic;margin-top:0.8rem">Conseil final : pour chaque texte cité, sois capable de répondre à quatre questions — quel problème l\'auteur traite-t-il ? Quelle est sa thèse ? Par quel raisonnement la défend-il ? Quelle limite ou objection peut-on lui opposer ?</p>'));
+
   wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">🎨 Références littéraires et artistiques</h3>'));
   REFERENCES.forEach((r) => {
     wrap.appendChild(el(`
@@ -336,6 +394,7 @@ const renderers = {
   penseurs: renderPenseurs,
   citations: renderCitations,
   vocabulaire: renderVocabulaire,
+  exemples: renderExemples,
   cartes: renderCartes,
   quiz: renderQuiz,
   methode: renderMethode

@@ -402,3 +402,27 @@ footer {
   main { padding: 1.4rem 0.9rem 3rem; }
   .notion-header h2 { font-size: 1.6rem; }
 }
+
+/* ---------- Œuvres expliquées ---------- */
+.oeuvre-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 0.6rem;
+}
+.oeuvre-card strong { color: var(--text); font-weight: normal; display: block; margin-bottom: 0.3rem; }
+.oeuvre-card p { font-size: 0.93rem; color: #d5d3cd; margin-bottom: 0.5rem; }
+.oeuvre-use { font-size: 0.88rem; color: var(--accent-2); background: var(--panel-2); border-radius: 6px; padding: 0.5rem 0.8rem; }
+
+/* ---------- Pièges ---------- */
+.piege-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--bad);
+  border-radius: 6px;
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 0.6rem;
+}
+.piege-card strong { color: var(--bad); font-weight: normal; display: block; margin-bottom: 0.25rem; }
+.piege-card p { font-size: 0.93rem; color: #d5d3cd; }

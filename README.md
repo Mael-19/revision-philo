@@ -15,14 +15,15 @@ python3 -m http.server 8000
 
 ## Onglets
 
-- **Cours** : sections dépliables par notion
+- **Cours** : sections dépliables par notion (dont un zoom approfondi sur Kant)
 - **Arguments** : 20 arguments classiques réutilisables en dissertation (avec références)
-- **Penseurs** : fiche par auteur (thèse, raisonnement, œuvres, limite) — ⭐ = à maîtriser en priorité
+- **Penseurs** : fiche par auteur (thèse, raisonnement, œuvres, limite) — ⭐ = à maîtriser en priorité — plus les œuvres expliquées des 10 philosophes centraux
+- **Exemples** : banque de 20 scènes littéraires/philosophiques à mobiliser + règles d'intégration
 - **Citations** : les citations à retenir
 - **Vocabulaire** : définitions + distinctions conceptuelles, avec barre de recherche
 - **Flashcards** : révision active (mélange aléatoire, retournement)
 - **Quiz** : QCM avec correction et score
-- **Méthode** : apprendre à disserter (intro, problématique, plan), 20 sujets d'entraînement et références littéraires/artistiques
+- **Méthode** : apprendre à disserter (intro, problématique, plan), 20 sujets d'entraînement, 10 pièges fréquents, mini-bibliographie et références littéraires/artistiques
 
 ## Ajouter du contenu plus tard
 
@@ -38,6 +39,11 @@ Tout le contenu est dans **`js/content.js`** :
 | `DISTINCTIONS` | Distinctions conceptuelles (titre, texte)                   |
 | `SUJETS`       | 20 sujets de dissertation (titre, enjeux)                   |
 | `REFERENCES`   | Références littéraires et artistiques (oeuvre, point)       |
+| `OEUVRES`      | Œuvres expliquées (philosophe, titre, texte, utiliser)      |
+| `EXEMPLES`     | Banque d'exemples (titre, source, texte, limite)            |
+| `REGLES_EXEMPLES` | Règles d'intégration des exemples en dissertation        |
+| `PIEGES`       | Pièges fréquents (piege, reponse)                           |
+| `BIBLIOGRAPHIE`| Textes prioritaires de révision (chaînes simples)           |
 | `METHODE`      | Chapitres de méthode (titre, intro, `blocs` avec `points`)  |
 
 Pour ajouter une nouvelle notion, copier la structure d'une entrée existante
