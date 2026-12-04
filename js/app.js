@@ -5,7 +5,11 @@ const tabs = document.querySelectorAll("#tabs button");
 let currentNotion = NOTIONS[0].id;
 let currentTab = "cours";
 
-const hasNotion = (x) => !x.notions || x.notions.includes(currentNotion);
+const hasNotion = (x) => {
+  if (x.notions) return x.notions.includes(getNotion(currentNotion).titre);
+  return currentNotion === NOTIONS[0].id;
+};
+const noContent = () => el('<p style="color:var(--muted);font-style:italic">Aucun contenu pour cette notion pour l\'instant.</p>');
 
 function renderNotionSwitch() {
   const sw = document.getElementById("notion-switch");
@@ -84,7 +88,9 @@ function renderCours() {
 /* ---------------- Arguments ---------------- */
 function renderArguments() {
   const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:0.5rem">⚖️ Arguments classiques réutilisables</h2><p style="color:var(--muted);margin-bottom:1.4rem">Chaque argument est formulé en quelques phrases pour pouvoir être adapté. Les citations sont des repères : vérifie la traduction.</p></div>');
-  ARGUMENTS.filter(hasNotion).forEach((a, i) => {
+  const args = ARGUMENTS.filter(hasNotion);
+  if (!args.length) wrap.appendChild(noContent());
+  args.forEach((a, i) => {
     wrap.appendChild(el(`
       <div class="arg-card">
         <div class="arg-num">${i + 1}</div>
@@ -107,7 +113,9 @@ function renderExemples() {
   REGLES_EXEMPLES.forEach((r) => ul.appendChild(el(`<li>${r}</li>`)));
   wrap.appendChild(regles);
 
-  EXEMPLES.forEach((x) => {
+  const ex = EXEMPLES.filter(hasNotion);
+  if (!ex.length) wrap.appendChild(el('<p style="color:var(--muted);font-style:italic;margin-bottom:1rem">Aucun exemple pour cette notion pour l\'instant.</p>'));
+  ex.forEach((x) => {
     wrap.appendChild(el(`
       <div class="arg-card">
         <h3 style="padding-left:0">${x.titre}</h3>
@@ -123,7 +131,9 @@ function renderExemples() {
 /* ---------------- Citations ---------------- */
 function renderCitations() {
   const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:1.4rem">💬 Citations à retenir</h2></div>');
-  CITATIONS.filter(hasNotion).forEach((c) => {
+  const cits = CITATIONS.filter(hasNotion);
+  if (!cits.length) wrap.appendChild(noContent());
+  cits.forEach((c) => {
     wrap.appendChild(el(`
       <div class="quote-card">
         <blockquote>« ${c.texte} »</blockquote>
@@ -138,7 +148,9 @@ function renderCitations() {
 function renderPenseurs() {
   const wrap = el('<div><h2 style="font-weight:normal;margin-bottom:0.5rem">👤 Les penseurs</h2><p style="color:var(--muted);margin-bottom:1.4rem">Pour chaque auteur : une thèse, un raisonnement, une œuvre et une limite. ⭐ = à maîtriser en priorité.</p></div>');
   const grid = el('<div class="author-grid"></div>');
-  [...AUTEURS].filter(hasNotion).sort((x, y) => (y.priorite ? 1 : 0) - (x.priorite ? 1 : 0)).forEach((a) => {
+  const auts = [...AUTEURS].filter(hasNotion).sort((x, y) => (y.priorite ? 1 : 0) - (x.priorite ? 1 : 0));
+  if (!auts.length) grid.appendChild(noContent());
+  auts.forEach((a) => {
     grid.appendChild(el(`
       <div class="author-card${a.priorite ? " prio" : ""}">
         <h3>${a.priorite ? '⭐ ' : ''}${a.nom}</h3>
@@ -153,7 +165,9 @@ function renderPenseurs() {
   wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">📖 Œuvres expliquées — le problème, l\'argument, l\'usage</h3>'));
   let current = null;
   let group = null;
-  OEUVRES.filter(hasNotion).forEach((o) => {
+  const oeu = OEUVRES.filter(hasNotion);
+  if (!oeu.length) wrap.appendChild(noContent());
+  oeu.forEach((o) => {
     if (o.philosophe !== current) {
       current = o.philosophe;
       group = el(`<div class="oeuvre-group"><h4 style="color:var(--accent);font-weight:normal;font-size:1.15rem;margin:1.2rem 0 0.7rem">${current}</h4></div>`);
@@ -180,7 +194,9 @@ function renderVocabulaire() {
   wrap.appendChild(defsTitle);
   wrap.appendChild(defs);
 
-  VOCABULAIRE.filter(hasNotion).forEach((v) => {
+  const voc = VOCABULAIRE.filter(hasNotion);
+  if (!voc.length) defs.appendChild(noContent());
+  voc.forEach((v) => {
     defs.appendChild(el(`
       <div class="vocab-item" data-term="${v.terme.toLowerCase()}">
         <strong>${v.terme}</strong>
@@ -191,7 +207,9 @@ function renderVocabulaire() {
 
   const distTitle = el('<h3 class="vocab-subtitle" style="margin-top:2rem">Distinctions conceptuelles à maîtriser</h3>');
   const dists = el('<div class="vocab-list"></div>');
-  DISTINCTIONS.filter(hasNotion).forEach((d) => {
+  const dist = DISTINCTIONS.filter(hasNotion);
+  if (!dist.length) dists.appendChild(noContent());
+  dist.forEach((d) => {
     dists.appendChild(el(`
       <div class="vocab-item">
         <strong>${d.titre}</strong>
@@ -369,7 +387,9 @@ function renderMethode() {
 
   wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">📝 Sujets d\'entraînement</h3>'));
   const sujetsGrid = el('<div class="sujets-grid"></div>');
-  SUJETS.filter(hasNotion).forEach((s, i) => {
+  const sjts = SUJETS.filter(hasNotion);
+  if (!sjts.length) sujetsGrid.appendChild(noContent());
+  sjts.forEach((s, i) => {
     sujetsGrid.appendChild(el(`
       <div class="sujet-card">
         <strong>${i + 1}. ${s.titre}</strong>
@@ -380,7 +400,9 @@ function renderMethode() {
   wrap.appendChild(sujetsGrid);
 
   wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">⚠️ Pièges fréquents et comment les éviter</h3>'));
-  PIEGES.forEach((p) => {
+  const pieges = PIEGES.filter(hasNotion);
+  if (!pieges.length) wrap.appendChild(noContent());
+  pieges.forEach((p) => {
     wrap.appendChild(el(`
       <div class="piege-card">
         <strong>${p.piege}</strong>
@@ -390,14 +412,18 @@ function renderMethode() {
   });
 
   wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">📚 Mini-bibliographie de révision</h3>'));
+  const biblioList = BIBLIOGRAPHIE.filter(hasNotion);
   const biblio = el('<div class="method-block"><ul></ul></div>');
   const biblioUl = biblio.querySelector("ul");
-  BIBLIOGRAPHIE.forEach((b) => biblioUl.appendChild(el(`<li>${b}</li>`)));
+  if (!biblioList.length) biblio.appendChild(noContent());
+  biblioList.forEach((b) => biblioUl.appendChild(el(`<li>${b}</li>`)));
   wrap.appendChild(biblio);
   wrap.appendChild(el('<p style="color:var(--muted);font-style:italic;margin-top:0.8rem">Conseil final : pour chaque texte cité, sois capable de répondre à quatre questions — quel problème l\'auteur traite-t-il ? Quelle est sa thèse ? Par quel raisonnement la défend-il ? Quelle limite ou objection peut-on lui opposer ?</p>'));
 
   wrap.appendChild(el('<h3 class="vocab-subtitle" style="margin-top:2.2rem">🎨 Références littéraires et artistiques</h3>'));
-  REFERENCES.forEach((r) => {
+  const refs = REFERENCES.filter(hasNotion);
+  if (!refs.length) wrap.appendChild(noContent());
+  refs.forEach((r) => {
     wrap.appendChild(el(`
       <div class="ref-card">
         <strong>${r.oeuvre}</strong>
