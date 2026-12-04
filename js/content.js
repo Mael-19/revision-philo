@@ -278,6 +278,61 @@ const NOTIONS = [
           "Cette stratégie de détournement du donné naturel est l'expression de la liberté humaine, non pas comme négation ou opposition à la nature, mais comme dépassement et transformation. Notre liberté ne peut être qu'une liberté en situation : la finitude de notre liberté (qui ne peut pas s'affranchir de toute limite naturelle et culturelle) est ce qui la rend justement possible — c'est parce que je ne peux pas tout que je dois choisir. En imaginant un être humain immortel et délié de toute relation à la nature, quelle serait la possibilité et la valeur de sa liberté ?",
           "Bilan : l'homme n'est ni anti-nature, ni pure nature — il se construit à la frontière entre les deux. Ouverture : la crise écologique repose aujourd'hui le problème — faut-il poursuivre la maîtrise de la nature, ou réapprendre à composer avec elle (Ferry, Le Nouvel ordre écologique) ?"
         ]
+      },
+      {
+        titre: "La nature : un concept polysémique et « énigmatique »",
+        contenu: [
+          "La nature est un concept polysémique : de quoi parlons-nous quand nous évoquons, quand nous invoquons, quand nous nous référons à la « nature » ? Les expressions du langage courant abondent : « la nature fait bien les choses », « la beauté de la nature », « un comportement naturel », « le naturel et l'artificiel », « c'est dans la nature de l'homme », « il faut protéger la nature »... Le mot est donc très utilisé, sans que l'on soit nécessairement capable de le définir.",
+          "La nature est un objet de pensée « énigmatique » (Merleau-Ponty) : est-elle devant nous ? En nous ? Familière ? Mystérieuse ? Est-elle spontanéité, inclination, pulsion ? Est-elle fondement, origine de toute chose, ou ce contre quoi nous devons lutter ?",
+          "À cette difficulté s'ajoute le fait que nous pouvons avoir une conception normative de la nature : une représentation construite, modelée par nos savoirs, nos valeurs, notre référentiel culturel. Aujourd'hui, face aux problématiques cruciales liées à l'environnement et à l'écologie, il est beaucoup question d'un retour à la nature — mais encore une fois, de quoi parle-t-on vraiment ?"
+        ]
+      },
+      {
+        titre: "Étymologies : natura/nascor, phusis/techné, culture/colere",
+        contenu: [
+          "Le mot nature vient du latin « natura », dérivé de « natus », participe passé de « nascor » (naître). Ce qui est naturel désignerait l'ensemble des éléments avec lesquels un être vient au monde : ce qui est donné à la naissance (inné, en nous), ce qui fait partie de notre enracinement biologique. Par exemple, le langage articulé est naturel à l'homme en ce sens qu'il a les capacités physiologiques d'articuler des sons.",
+          "La nature s'oppose alors à la culture (du latin « colere » : entourer de soins, cultiver, travailler la terre) : serait culturel tout ce qui s'ajoute à la nature, tout ce qui n'existe pas comme tel dans la nature, qui procède d'une invention ou d'une transformation de l'homme.",
+          "En grec, c'est « phusis » (de « phuomai » : faire pousser, croître, naître) qui désigne la nature, et renvoie à tout être naturel, par opposition à l'objet fabriqué, au monde de l'art et de la « techné » (toute production, donc le travail humain, l'art, les techniques). Dans le monde grec, la nature ne s'oppose donc pas à la culture, mais à la techné.",
+          "La nature apparaît alors comme l'ensemble du réel sans la dimension artificielle, ce qui existe indépendamment de l'homme. L'artificiel (artefact : produit de l'art) désigne tout ce qui s'ajoute à la nature et ne pourrait exister sans l'intervention de l'homme. Pour Aristote, les choses qui existent par nature existent par elles-mêmes : sans intervention humaine, et avec leur principe de mouvement en elles-mêmes. Bacon résume : « l'art, c'est tout ce que l'homme ajoute à la nature » (Novum Organum).",
+          "Attention : la distinction naturel/artificiel peut être remise en question. Ne peut-on pas considérer certains êtres vivants comme de belles machines, la nature comme un artisan ? Inversement, certaines machines sont conçues en s'inspirant de modèles naturels (la bionique : champ de recherche et d'ingénierie qui transpose dans l'électronique des dispositifs imités du monde vivant). Ne peut-on pas soutenir avec Descartes qu'il n'y a qu'une différence de degré, et non de nature, entre les êtres artificiels et les êtres naturels ?"
+        ]
+      },
+      {
+        titre: "Deux définitions de la nature : naturée et naturante (Spinoza)",
+        contenu: [
+          "Premier axe : la nature désigne l'ensemble des choses naturelles — ce que Spinoza, dans l'Éthique, nomme la Nature naturée. On retrouve ici l'idée de la nature comme l'ensemble des phénomènes qui existent dans l'univers, ce qui inclut l'homme lui-même comme un élément appartenant à cette nature, car soumis, par son corps, aux lois du mouvement et du vivant.",
+          "Second axe : la nature désigne aussi une puissance d'engendrement — ce qui produit ces êtres naturels (la Nature naturante chez Spinoza). La nature « produit » la nature : elle fait jaillir ses propres formes sans l'intervention de l'homme. Elle devient alors « mère nature », une puissance qu'on peut presque personnifier, sacraliser, voire diviniser, comme l'ont fait de nombreuses traditions philosophiques ou religieuses.",
+          "On retrouve dans la littérature et la poésie cette personnification de la nature, en particulier dans le romantisme, qui voit la nature comme « mère des images », source d'inspiration, mais aussi comme modèle indépassable que l'artiste, par son œuvre, idéalise et sublime (cf. fiche sur l'art)."
+        ]
+      },
+      {
+        titre: "La science moderne : la nature désacralisée",
+        contenu: [
+          "Avec l'avènement de la science moderne, la nature semble désacralisée : elle n'est plus une sorte de déesse qui crée les choses, mais devient, sous l'essor des sciences de la nature, l'ensemble des lois par lequel le réel est connu — les lois scientifiques que la physique découvre. La nature désigne alors, comme le dira Kant, « l'existence des choses en tant que celle-ci obéit à des lois naturelles ».",
+          "Connue et connaissable, obéissant à des lois que la raison humaine peut modéliser et tester par l'expérimentation, la nature perd sa dimension sacrée, son statut de puissance mystérieuse à laquelle l'homme lui-même serait soumis. Non seulement l'homme peut connaître la nature, mais il devient capable de prévoir les phénomènes naturels et d'agir sur eux avec des moyens et des possibilités jamais égalés dans l'histoire des techniques humaines.",
+          "Max Weber résume ce processus : « la science a opéré un désenchantement du monde » (Le Savant et le politique, 1917).",
+          "D'où la question centrale : comment penser la place de l'homme dans cette nature à laquelle il appartient sans y appartenir entièrement, puisqu'il ne cesse de la transformer, d'y marquer son empreinte, de l'humaniser ?"
+        ]
+      },
+      {
+        titre: "Nature et liberté : l'homme au sein de la nature",
+        contenu: [
+          "L'être humain se construit-il contre la nature, au prix d'un arrachement à celle-ci, aux inclinations, aux pulsions ? Partant du fait que ce qui est soumis à des lois est déterminé (déterminisme de la nature), se pose la question de la place de l'homme au sein de cette nature, en tant qu'il se définit comme liberté : comment penser la possibilité pour l'homme d'échapper aux lois de la nature, c'est-à-dire de se constituer comme « une capacité de commencement pur » (Kant) ? La liberté fait-elle de nous des êtres d'exception au sein de la nature ?",
+          "Il semble difficile d'admettre que la nature puisse servir de modèle à l'action humaine, et encore moins de fondement au droit, au risque de légitimer le droit par la force — donc par la nature (critique de la loi du plus fort). Mais alors, si la nature ne peut servir de norme à l'action humaine, sur quoi fonder celle-ci ? Sur quelles valeurs ? La culture — entendue comme la transformation par l'homme de la nature en lui et hors de lui — ne s'obtiendrait qu'au prix d'une lutte contre tout ce qui nous ramène à notre part naturelle, à notre « animalité ». N'est-ce pas là, comme l'a montré Kant, tout l'effort moral de l'homme : se donner d'autres principes que ses impulsions et ses inclinations ?",
+          "Si l'homme semble pouvoir être défini comme le seul animal cultivé et éduqué — donc, en un certain sens, dénaturé (Rousseau) —, est-ce à dire que chez lui rien ne serait donné, et que tout serait construit, fabriqué, institué ? Notre humanité ne se construit-elle qu'au prix d'un certain artifice ? « On ne naît pas homme, on le devient » (Érasme).",
+          "Éclairage par le langage : dans la parole articulée, l'homme se donne à voir et à entendre comme un être de nature ET de culture. Le langage est en partie naturel (il présuppose une base génétique et physiologique), mais la langue est une réalité culturelle : une convention de signes instituée par une communauté humaine, objet d'un apprentissage et d'une transmission.",
+          "Comme l'écrit Merleau-Ponty : « il est impossible de superposer chez l'homme une première couche de comportement que l'on appellerait naturelle, et un monde culturel et fabriqué. Tout est fabriqué et tout est naturel chez l'homme » (Phénoménologie de la perception, 1945)."
+        ]
+      },
+      {
+        titre: "La nature croisée avec les autres notions du programme",
+        contenu: [
+          "Nature et science : la science nous fait-elle connaître la nature ? Pour comprendre l'être naturel, faut-il le considérer comme une machine ?",
+          "Nature et technique : la technique ne sert-elle qu'à nous rendre maîtres de la nature ? La technique nous éloigne-t-elle de la nature ?",
+          "Nature et art : faut-il penser l'art comme une imitation de la nature ? La seule beauté indiscutable est-elle la beauté naturelle ? Pourquoi trouvons-nous que la nature est belle ?",
+          "Nature et liberté : être libre, est-ce s'arracher à la nature ? L'homme est-il libre par nature ?",
+          "Nature et bonheur / justice / morale : la nature peut-elle être un modèle de justice ? Peut-on parler d'une nature humaine ?"
+        ]
       }
     ],
     cartes: [
@@ -292,7 +347,15 @@ const NOTIONS = [
       { q: "Qu'est-ce que la perfectibilité chez Rousseau ?", r: "La capacité propre à l'homme de se transformer lui-même (à ne pas entendre au plan moral). Nous ne sommes pas des animaux « dénaturés » ayant perdu une nature première, mais des animaux culturels." },
       { q: "Pourquoi Épicure invite-t-il à régler nos désirs sur la nature ?", r: "Pour accéder au bonheur : distinguer les désirs naturels et nécessaires des désirs superflus ou irréalisables, et combattre ces derniers. La nature devient une mesure, non une ennemie." },
       { q: "Pourquoi la finitude rend-elle la liberté possible ?", r: "La liberté est une liberté en situation : c'est parce que je ne peux pas tout (limites naturelles et culturelles) que je dois choisir. Un être immortel et délié de toute relation à la nature n'aurait ni la même possibilité ni la même valeur de liberté." },
-      { q: "Que montre Jean Rostand sur l'évolution humaine ?", r: "L'Homme a cessé d'évoluer : l'histoire humaine n'a guère altéré le statut de l'espèce (morphologie, physiologie). Le facteur social est considérable, mais le facteur biologique reste décisif au départ du « miracle humain »." }
+      { q: "Que montre Jean Rostand sur l'évolution humaine ?", r: "L'Homme a cessé d'évoluer : l'histoire humaine n'a guère altéré le statut de l'espèce (morphologie, physiologie). Le facteur social est considérable, mais le facteur biologique reste décisif au départ du « miracle humain »." },
+      { q: "Quelle est l'étymologie de « nature » et de « culture » ?", r: "Nature vient du latin natura, dérivé de nascor (naître) : ce avec quoi un être vient au monde, le donné à la naissance (inné). Culture vient de colere (entourer de soins, cultiver, travailler la terre) : tout ce qui s'ajoute à la nature, qui procède d'une invention ou transformation de l'homme." },
+      { q: "À quoi s'oppose la nature (phusis) dans le monde grec ?", r: "À la techné (toute production : travail humain, art, techniques), non à la culture. Phusis (de phuomai : faire pousser, croître) renvoie à tout être naturel, par opposition à l'objet fabriqué et au monde de l'art." },
+      { q: "Que sont la Nature naturée et la Nature naturante chez Spinoza ?", r: "Nature naturée (Éthique) : l'ensemble des choses naturelles, des phénomènes de l'univers — incluant l'homme, soumis par son corps aux lois du mouvement et du vivant. Nature naturante : la puissance d'engendrement qui produit ces êtres — la « mère nature », puissance qu'on peut sacraliser, voire diviniser." },
+      { q: "Comment le romantisme représente-t-il la nature ?", r: "Comme « mère des images », source d'inspiration, mais aussi comme modèle indépassable que l'artiste, par son œuvre, idéalise et sublime." },
+      { q: "Que signifie le « désenchantement du monde » (Weber) ?", r: "La science a désacralisé la nature : elle n'est plus une déesse créatrice ni une puissance mystérieuse, mais l'ensemble des lois que la raison modélise et teste par l'expérimentation (Kant : « l'existence des choses en tant que celle-ci obéit à des lois naturelles »). L'homme peut la connaître, la prévoir, agir sur elle." },
+      { q: "Pourquoi la nature ne peut-elle pas fonder le droit ni l'action morale ?", r: "Parce que ce serait légitimer le droit par la force (critique de la loi du plus fort). Si la nature n'est pas une norme, l'homme doit fonder l'action sur des valeurs : tout l'effort moral (Kant) consiste à se donner d'autres principes que ses impulsions et ses inclinations." },
+      { q: "Que montre l'exemple du langage sur le rapport nature/culture ?", r: "Le langage articulé est en partie naturel (base génétique et physiologique), mais la langue est une réalité culturelle : convention de signes instituée par une communauté, objet d'apprentissage et de transmission. L'homme est un être de nature ET de culture." },
+      { q: "Qu'est-ce que la bionique, et quel problème pose-t-elle ?", r: "Un champ de recherche et d'ingénierie qui transpose dans l'électronique des dispositifs imités du monde vivant. Elle brouille l'opposition naturel/artificiel : les machines s'inspirent du naturel, et le vivant peut être pensé comme une machine." },
     ],
     quiz: [
       { q: "Chez Aristote, ce qui existe par nature se caractérise par :", choix: ["L'absence de tout mouvement", "Un principe interne de mouvement et de repos", "Le fait d'être fabriqué par l'homme", "Sa perfection"], rep: 1 },
@@ -304,7 +367,13 @@ const NOTIONS = [
       { q: "La perfectibilité de l'homme (Rousseau) désigne :", choix: ["Un progrès moral garanti", "La capacité à se transformer soi-même", "La perfection de la nature", "L'instinct de survie"], rep: 1 },
       { q: "Pour Épicure, régler ses désirs sur la nature sert à :", choix: ["Soumettre la nature", "Accéder au bonheur", "Justifier la technique", "Nier le corps"], rep: 1 },
       { q: "« C'est parce que je ne peux pas tout que je dois choisir » illustre :", choix: ["Le déterminisme", "La liberté en situation (finitude)", "Le libre arbitre absolu", "Le fatalisme"], rep: 1 },
-      { q: "Selon Jean Rostand, l'évolution humaine s'explique par :", choix: ["Le facteur biologique seul", "Le facteur social seul", "Le facteur biologique décisif au départ, le facteur social ensuite", "Le pur hasard"], rep: 2 }
+      { q: "Selon Jean Rostand, l'évolution humaine s'explique par :", choix: ["Le facteur biologique seul", "Le facteur social seul", "Le facteur biologique décisif au départ, le facteur social ensuite", "Le pur hasard"], rep: 2 },
+      { q: "Le mot « nature » vient du latin natura, dérivé de :", choix: ["nare (nager)", "nascor (naître)", "novus (nouveau)", "nativus (native)"], rep: 1 },
+      { q: "Dans le monde grec, la nature (phusis) s'oppose à :", choix: ["La culture", "La techné (toute production humaine)", "La politique", "La logique"], rep: 1 },
+      { q: "Chez Spinoza, la Nature naturante désigne :", choix: ["L'ensemble des choses naturelles", "La puissance d'engendrement qui produit les êtres naturels", "La nature sauvage et préservée", "Le monde artificiel"], rep: 1 },
+      { q: "« La science a opéré un désenchantement du monde » est de :", choix: ["Descartes", "Max Weber", "Bacon", "Aristote"], rep: 1 },
+      { q: "Pourquoi la nature ne peut-elle pas fonder le droit ?", choix: ["Parce qu'elle est muette", "Parce que ce serait légitimer le droit par la force (loi du plus fort)", "Parce que le droit est d'origine divine", "Parce que la nature est injuste"], rep: 1 },
+      { q: "Selon Merleau-Ponty, chez l'homme :", choix: ["La culture remplace la nature", "Tout est fabriqué et tout est naturel", "Rien n'est naturel", "Seul l'instinct compte"], rep: 1 },
     ]
   }
 ];
@@ -341,6 +410,10 @@ const CITATIONS = [
   { texte: "Tout est naturel et fabriqué en l'homme.", auteur: "Merleau-Ponty", notion: "La Nature" },
   { texte: "La nature [donne la vie] tout autant au virus du sida qu'au bébé phoque, à la peste et au choléra comme à la forêt et au ruisseau.", auteur: "Luc Ferry", notion: "La Nature" },
   { texte: "Contrairement à ce qu'on croit volontiers, l'Homme a depuis longtemps cessé d'évoluer.", auteur: "Jean Rostand", notion: "La Nature" },
+  { texte: "L'art, c'est tout ce que l'homme ajoute à la nature.", auteur: "Bacon", notion: "La Nature" },
+  { texte: "La nature est l'existence des choses en tant que celle-ci obéit à des lois naturelles.", auteur: "Kant", notion: "La Nature" },
+  { texte: "La science a opéré un désenchantement du monde.", auteur: "Max Weber", notion: "La Nature" },
+  { texte: "On ne naît pas homme, on le devient.", auteur: "Érasme", notion: "La Nature" },
 ];
 
 const AUTEURS = [
@@ -658,6 +731,11 @@ const VOCABULAIRE = [
   { terme: "Dénaturation", notions: ["La Nature"], def: "Action de modifier ou de perdre la nature d'une chose. Attention : pour Merleau-Ponty, l'homme n'est pas « dénaturé » — il est d'emblée naturel et culturel." },
   { terme: "Instinct", notions: ["La Nature"], def: "Programme comportemental inné et spontané propre à l'animal. L'homme, certes ancré dans la nature, peut détourner ses conduites biologiques en conduites symboliques." },
   { terme: "Technique", notions: ["La Nature"], def: "Ensemble de procédés et d'outils par lesquels l'homme transforme la nature. Auxiliaire de survie (Prométhée), elle pose aussi la question des limites de la maîtrise." },
+  { terme: "Phusis", notions: ["La Nature"], def: "Mot grec désignant la nature (de phuomai : faire pousser, croître, naître), par opposition à l'objet fabriqué et au monde de la techné." },
+  { terme: "Techné", notions: ["La Nature"], def: "En grec, toute production humaine : travail, art, techniques. Dans le monde grec, c'est à la techné — non à la culture — que s'oppose la nature." },
+  { terme: "Nature naturée / Nature naturante", notions: ["La Nature"], def: "Chez Spinoza (Éthique) : la naturée est l'ensemble des choses naturelles ; la naturante est la puissance d'engendrement qui les produit — la « mère nature » qu'on peut sacraliser." },
+  { terme: "Désenchantement du monde", notions: ["La Nature"], def: "Formule de Max Weber : la science désacralise la nature, qui cesse d'être une puissance mystérieuse pour devenir un ensemble de lois connaissables, prévisibles, manipulables." },
+  { terme: "Bionique", notions: ["La Nature"], def: "Champ de recherche et d'ingénierie qui transpose dans l'électronique des dispositifs imités du monde vivant — brouille l'opposition naturel/artificiel." },
 ];
 
 const DISTINCTIONS = [
@@ -722,6 +800,11 @@ const SUJETS = [
   { titre: "Le retour à la nature est-il un idéal ?", notions: ["La Nature"], enjeux: "Naïveté du mythe de la nature bienveillante (Ferry) ; hostilité du milieu ; la nature comme mesure (Épicure)." },
   { titre: "L'homme est-il un animal comme les autres ?", notions: ["La Nature"], enjeux: "Continuité biologique (Rostand) ; rupture culturelle (Bataille) ; conduite symbolique (Merleau-Ponty)." },
   { titre: "La distinction nature / culture a-t-elle encore un sens ?", notions: ["La Nature"], enjeux: "Porosité de la frontière ; débat inné/acquis ; transformations contemporaines du vivant." },
+  { titre: "La nature peut-elle servir de modèle à l'homme ?", notions: ["La Nature"], enjeux: "Nature comme norme ; critique de la loi du plus fort ; mesure des désirs (Épicure) contre naturalisation des valeurs." },
+  { titre: "Peut-on dire que la nature fait bien les choses ?", notions: ["La Nature"], enjeux: "Nature bienveillante ou indifférente (Ferry) ; ordre et régulation spontanés ; place de l'intervention humaine." },
+  { titre: "Peut-on se donner comme règle morale de suivre la nature ?", notions: ["La Nature"], enjeux: "Naturalisme moral ; effort moral kantien contre les inclinations ; nature comme mesure (Épicure) ou comme carcan." },
+  { titre: "Est-il légitime d'opposer en l'homme la nature et la culture ?", notions: ["La Nature"], enjeux: "Superposition de deux couches ou indissociabilité (Merleau-Ponty) ; langage et langue ; inné/acquis." },
+  { titre: "La nature a-t-elle des droits ?", notions: ["La Nature"], enjeux: "Écologie et éthique environnementale ; sujet de droit ; valeur intrinsèque de la nature contre sa réduction à une ressource." },
 ];
 
 const REFERENCES = [
@@ -796,8 +879,8 @@ const OEUVRES = [
   { philosophe: "Kierkegaard", titre: "Post-scriptum aux Miettes philosophiques (1846)", texte: "Aucun système objectif ne peut épuiser la vérité de l'existence : dans les questions existentielles, la manière dont un individu s'engage compte autant que l'accumulation de connaissances abstraites. La foi implique appropriation subjective, risque et décision — sans que toutes les croyances se valent pour autant : Kierkegaard insiste sur la difficulté de vivre une vérité, non sur la suppression de toute exigence.", utiliser: "Engagement, singularité, subjectivité." },
   { philosophe: "Descartes", titre: "Méditations métaphysiques (1641)", texte: "Descartes reconstruit le savoir en cherchant une certitude qui résiste au doute le plus radical. Dans les 3e et 5e Méditations, il avance des arguments en faveur de l'existence de Dieu à partir de l'idée d'un être infini et parfait. Dieu, parfait et non trompeur, garantit ensuite les perceptions claires et distinctes. Ses preuves sont discutées, notamment à cause du cercle cartésien : comment garantir la fiabilité de nos idées claires et distinctes avant d'avoir établi la véracité divine ?", utiliser: "Preuve de Dieu, vérité, doute, raison et foi. Ne pas dire que Descartes oppose foi et raison : il cherche à établir rationnellement certains fondements métaphysiques." },
 
-  { philosophe: "Aristote", notions: ["La Nature"], titre: "Physiques, II, 1", texte: "On distingue parmi les choses qui existent celles qui existent par nature et celles qui existent par d'autres causes. Par nature : les animaux, les plantes, les corps simples (terre, feu, air, eau) — toutes ces choses ont en elles-mêmes un principe de mouvement. Au contraire, un lit ou un manteau est un produit de l'art, sans tendance naturelle au changement sauf par accident.", utiliser: "Définir la nature ; opposer naturel et artificiel ; réfléchir sur ce que l'homme ajoute au donné." },
-  { philosophe: "Descartes", notions: ["La Nature"], titre: "Principes de la philosophie, IV, § 203", texte: "Aucune différence entre les machines que font les artisans et les divers corps que la nature seule compose, sinon que les effets et mouvements des machines ne dépendent que de l'agencement de certains tuyaux ou ressorts — le corps lui-même ne dépendant que de l'agencement de parties de la matière.", utiliser: "Le modèle mécanique de la nature ; la science comme maîtrise ; discuter la limite entre vivant et machine." },
+  { philosophe: "Aristote", notions: ["La Nature"], titre: "Physiques, II, 1", texte: "On distingue parmi les choses qui existent celles qui existent par nature et celles qui existent par d'autres causes. Par nature : les animaux, les plantes, les corps simples (terre, feu, air, eau) — toutes ces choses ont en elles-mêmes un principe de mouvement. Au contraire, un lit ou un manteau est un produit de l'art, sans tendance naturelle au changement sauf par accident. Aristote fonde ainsi l'opposition nature / art du point de vue de la production : l'être vivant se donne à lui-même ses mouvements de croissance et d'altération (division cellulaire, développement, vieillissement), il ne les tire pas d'une force extérieure. Kant distinguera la force formatrice propre au vivant (se reproduire, s'auto-réparer) et la force motrice, d'origine externe, qui met en mouvement les objets artificiels.", utiliser: "Définir la nature ; opposer naturel et artificiel ; réfléchir sur ce que l'homme ajoute au donné." },
+  { philosophe: "Descartes", notions: ["La Nature"], titre: "Principes de la philosophie, IV, § 203", texte: "Aucune différence entre les machines que font les artisans et les divers corps que la nature seule compose, sinon que les effets et mouvements des machines ne dépendent que de l'agencement de certains tuyaux ou ressorts — le corps lui-même ne dépendant que de l'agencement de parties de la matière. La différence entre naturel et artificiel n'est donc pas de nature mais de degré (taille, complexité des éléments) : toutes les règles de la mécanique appartiennent à la physique. Descartes va jusqu'à dire qu'une montre qui marque les heures fait cela aussi « naturellement » qu'il est à un arbre de produire des fruits — sans affirmer pleinement que le vivant est une machine, il laisse entendre que la nature serait une immense machine dont il faut chercher les rouages : qui en serait l'artisan ?", utiliser: "Le modèle mécanique de la nature ; la science comme maîtrise ; discuter la limite entre vivant et machine." },
   { philosophe: "Georges Bataille", notions: ["La Nature"], titre: "L'Érotisme (1957)", texte: "L'homme est l'animal qui n'accepte pas simplement le donné naturel, qui le nie. Il change le monde extérieur naturel, en tire des outils et des objets fabriqués qui composent le monde humain. Il se refuse à donner à la satisfaction de ses besoins animaux le cours libre auquel l'animal n'apporterait pas de réserve.", utiliser: "La négation du donné comme définition de l'homme ; anti-nature ; culture contre nature." },
   { philosophe: "Jean Rostand", notions: ["La Nature"], titre: "Peut-on modifier l'homme ? (1950)", texte: "L'Homme a depuis longtemps cessé d'évoluer : l'histoire humaine n'a point ou guère altéré le statut de l'espèce. Le facteur social est considérable dans l'évolution humaine, mais c'est le facteur biologique qui joue le rôle décisif au départ de l'aventure — le « miracle humain ».", utiliser: "Continuité biologique de l'homme avec l'animal ; poids du donné ; inné/acquis." },
 ];
