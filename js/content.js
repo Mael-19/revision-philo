@@ -126,6 +126,18 @@ const NOTIONS = [
         ]
       },
       {
+        titre: "Zoom approfondi : Freud, L'Avenir d'une illusion (1927)",
+        contenu: [
+          "Freud (1856-1939), médecin neurologue autrichien, fondateur de la psychanalyse, publie L'Avenir d'une illusion en 1927, dans l'entre-deux-guerres. Son diagnostic : la religion est un grand symptôme collectif de l'infantilisation humaine. Concepts clés de la psychanalyse : complexe d'Œdipe, refoulement, pulsions.",
+          "1. Décoder, non réfuter — Freud n'écrit pas comme le philosophe, qui cherche une vérité métaphysique, mais comme le psychanalyste : il décode les mécanismes psychiques cachés derrière l'art, la morale et la religion. Définition centrale : « nous appelons illusion une croyance lorsque la réalisation d'un désir est prévalente ». Une illusion n'est donc ni une simple erreur ni une idée délirante : ce qui la définit, c'est le désir qui la porte.",
+          "2. Le cadre : la théorie psychanalytique de la personnalité — le conscient (pensées, perceptions), le préconscient (souvenirs, connaissances emmagasinées) et l'inconscient (instincts, peurs, traumatismes, violence, égoïsme). La conscience n'est que la partie émergée de l'iceberg : l'essentiel de la vie psychique échappe au sujet lui-même.",
+          "3. Pourquoi la religion ? Une double menace — d'un côté la nature, puissance aveugle et destructrice (catastrophes, maladies, vieillesse, mort) ; de l'autre la civilisation, aux liens fragiles et violents entre les hommes. Face à la nature, l'homme se sent faible et démuni, comme un enfant : il transpose la protection parentale à l'échelle cosmique — le père devient Dieu.",
+          "4. Une triple mission — anthropomorphiser : rendre la nature familière pour négocier avec elle par les rites et la prière ; consoler : la justice divine et l'au-delà répondent aux injustices terrestres ; sacraliser les interdits : la religion donne aux prohibitions une autorité qui empêche les hommes de s'entre-détruire.",
+          "5. Le dépassement : une illusion dangereuse — les torts de la religion : elle maintient l'humanité dans une minorité intellectuelle et affective permanente, impose des dogmes indiscutables et paralyse l'esprit critique (effet anesthésiant). Le pari de Freud : la science et la raison, austères et sans paradis magique, mais porteuses de vérité objective. Grandir, c'est quitter les béquilles de la foi pour la science et la raison.",
+          "Piège à éviter : expliquer psychiquement la croyance n'est pas réfuter son objet. Que le désir produise l'idée de Dieu ne prouve pas que Dieu n'existe pas — c'est le sophisme génétique. Freud propose une généalogie de la croyance, pas une démonstration métaphysique."
+        ]
+      },
+      {
         titre: "Foi et raison : peut-on les opposer ?",
         contenu: [
           "La foi apparente à la catégorie de l'irrationnel — mais c'est à peine le lieu de l'opposer à la raison : au sens strict, elle ne fait rien « savoir ».",
@@ -165,6 +177,9 @@ const NOTIONS = [
       { q: "Quelle nuance Schopenhauer apporte-t-il à la fin du texte ?", r: "« Rien pourtant qui soit inconciliable avec les résultats de la raison » : la foi enseigne dans son domaine propre, là où la raison ne peut intervenir — si les deux s'entrechoquaient, la vérité rationnelle l'emporterait." },
       { q: "Chez Bergson, quelle est la différence entre religion statique et religion dynamique ?", r: "Statique : fonction fabulatrice qui protège la société contre les inquiétudes (lien horizontal : réponse culturelle et collective face au désordre social). Dynamique : expérience mystique et élan créateur qui dépasse les habitudes collectives (lien vertical : rapport au créateur qui élève par le transcendant)." },
       { q: "Qu'est-ce qu'une « illusion » chez Freud ?", r: "Une croyance motivée par l'accomplissement d'un désir (L'Avenir d'une illusion). Une illusion n'est pas nécessairement fausse, mais son origine désirante n'est pas une preuve de vérité." },
+      { q: "Selon Freud, quelles sont les deux menaces auxquelles la religion répond ?", r: "La nature (puissance aveugle et destructrice : catastrophes, maladies, mort) et la civilisation (liens fragiles et violents entre les hommes). Face à la nature, l'homme démuni transpose la protection parentale à l'échelle cosmique : le père devient Dieu." },
+      { q: "Quelle est la triple mission de la religion selon Freud ?", r: "Anthropomorphiser (négocier avec la nature par les rites et la prière), consoler (justice divine et au-delà face aux injustices terrestres), sacraliser les interdits (empêcher les hommes de s'entre-détruire)." },
+      { q: "Décrivez la topique freudienne (théorie psychanalytique de la personnalité).", r: "Le conscient (pensées, perceptions), le préconscient (souvenirs, connaissances emmagasinées) et l'inconscient (instincts, peurs, traumatismes, violence, égoïsme). La conscience n'est que la partie émergée de l'iceberg." },
       { q: "Que signifie « Dieu est mort » chez Nietzsche ?", r: "Pas la simple découverte que Dieu n'existe pas : l'effondrement culturel de la puissance organisatrice de la croyance chrétienne en Europe, et la crise de valeurs qui en résulte." },
       { q: "Qu'est-ce que la projection chez Feuerbach ?", r: "L'homme projette dans Dieu ses propres qualités idéalisées : la théologie est une anthropologie (L'Essence du christianisme). Mais expliquer l'origine d'une croyance n'est pas la réfuter." },
       { q: "Qu'est-ce qu'une hiérophanie ?", r: "La manifestation du sacré dans un objet, un lieu ou un événement (Eliade, Le Sacré et le profane)." },
@@ -204,6 +219,8 @@ const NOTIONS = [
       { q: "Chez Bergson, le lien horizontal désigne :", choix: ["Le rapport au créateur", "La réponse culturelle et collective face au désordre social", "Le lien entre foi et raison", "Le lien entre les dogmes"], rep: 1 },
       { q: "Chez Bergson, le lien vertical désigne :", choix: ["La hiérarchie sociale", "Le rapport à l'État", "Le rapport entre l'homme et son créateur qui l'élève par le transcendant", "Le lien entre les religions"], rep: 2 },
       { q: "Chez Freud, une « illusion » est :", choix: ["Une croyance nécessairement fausse", "Un mensonge volontaire", "Une croyance motivée par un désir", "Une erreur de calcul"], rep: 2 },
+      { q: "Chez Freud, quelle est la triple mission de la religion ?", choix: ["Prouver Dieu, consoler, punir", "Anthropomorphiser la nature, consoler, sacraliser les interdits", "Organiser la société, éduquer, soigner", "Remplacer la science, moraliser, légiférer"], rep: 1 },
+      { q: "Dans la topique freudienne, l'inconscient contient :", choix: ["Uniquement des souvenirs oubliés", "Des instincts, peurs, traumatismes, violence et égoïsme", "Les perceptions actuelles", "Les connaissances emmagasinées"], rep: 1 },
       { q: "Selon Marx, la religion est :", choix: ["Le soupir de la créature opprimée", "Le fondement de la science", "Une preuve de Dieu", "Une science sociale"], rep: 0 },
       { q: "Pour Feuerbach, la théologie est :", choix: ["Une science divine", "Une anthropologie (projection des qualités humaines)", "Une logique formelle", "Une physique"], rep: 1 },
       { q: "Une hiérophanie est :", choix: ["Une interdiction rituelle", "La manifestation du sacré dans un lieu, objet ou événement", "Un type de prière", "Une hérésie"], rep: 1 },
@@ -224,6 +241,7 @@ const CITATIONS = [
   { texte: "Invoquer la volonté de Dieu, c'est se réfugier dans l'ignorance.", auteur: "Spinoza", notion: "La Religion" },
   { texte: "On ne peut ni prouver ni réfuter l'existence de Dieu.", auteur: "Kant", notion: "La Religion" },
   { texte: "La religion est un phénomène éminemment collectif.", auteur: "Durkheim", notion: "La Religion" },
+  { texte: "Nous appelons illusion une croyance lorsque la réalisation d'un désir est prévalente.", auteur: "Freud", notion: "La Religion" },
   { texte: "La foi enseigne ce qu'on ne peut savoir.", auteur: "Schopenhauer", notion: "La Religion" },
   { texte: "La foi est sensible au cœur et non à la raison.", auteur: "Pascal", notion: "La Religion" },
   { texte: "Croire pour comprendre.", auteur: "Saint Augustin", notion: "La Religion" },
